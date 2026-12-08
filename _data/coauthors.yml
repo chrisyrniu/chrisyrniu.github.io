@@ -7,6 +7,8 @@
     url: https://shiqiliu-67.github.io/
   - firstname: ["Changliu"]
     url: https://www.ri.cmu.edu/ri-faculty/changliu-liu/
+  - firstname: ["Weiyu"]
+    url: https://www.weiyuliu.com/
 
 "Hu":
   - firstname: ["Hanjiang"]
@@ -153,12 +155,16 @@
     url: https://hychen-naza.github.io/
   - firstname: ["Binghong"]
     url: https://wudicbh.github.io/
+  - firstname: ["Ruoqu"]
+    url: http://ruoqu.cc/
 
 "Chen*":
   - firstname: ["Letian"]
     url: http://www.letianchen.me/
   - firstname: ["Binghong"]
     url: https://wudicbh.github.io/
+  - firstname: ["Ruoqu"]
+    url: http://ruoqu.cc/
 
 "Francis":
   - firstname: ["Jonathan"]
@@ -261,6 +267,8 @@
 "Wu":
   - firstname: [Tiancheng]
     url: https://tonybest318.github.io/
+  - firstname: ["Jiajun"]
+    url: https://jiajunwu.com/
 
 "Zhou":
   - firstname: ["Shuai"]
@@ -305,3 +313,23 @@
 "Iqbal":
   - firstname: ["Umar"]
     url: https://www.umariqbal.info/
+
+"Elmoghany":
+  - firstname: ["Mohamed"]
+    url: https://elmoghany.github.io/
+
+"Elmoghany*":
+  - firstname: ["Mohamed"]
+    url: https://elmoghany.github.io/
+
+"Tian":
+  - firstname: ["Stephen"]
+    url: https://s-tian.github.io/
+
+"Guo":
+  - firstname: ["Michelle"]
+    url: https://shellguo.com/
+
+"Fei-Fei":
+  - firstname: ["Li"]
+    url: https://profiles.stanford.edu/fei-fei-li
